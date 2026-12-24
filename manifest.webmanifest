@@ -1,0 +1,10 @@
+{
+  "name": "Interior Studio",
+  "short_name": "Interior Studio",
+  "description": "Private offline-first interior estimation app",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f5f1",
+  "theme_color": "#202b26",
+  "icons": []
+}
